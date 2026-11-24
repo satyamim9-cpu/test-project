@@ -1,0 +1,176 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Open Interest Explained</title>
+<style>
+:root{--navy:#0b1f33;--ink:#13263a;--muted:#6a7a8c;--bg:#f4f6f9;--blue:#2563eb;--green:#16a34a;--red:#dc2626;--amber:#d97706;--yellow:#fde68a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);font-family:Inter,sans-serif;color:var(--ink)}
+#stage{position:relative;width:1920px;height:1080px;background:radial-gradient(1100px 650px at 90% -10%,#dbe7fb 0,transparent 60%),var(--bg)}
+.top{position:absolute;top:0;left:0;right:0;height:110px;display:flex;align-items:center;padding:0 110px;background:#fff;border-bottom:1px solid #e2e8f0}
+.brand{display:flex;align-items:center;gap:16px;font-weight:800;font-size:38px;color:var(--navy)}
+.crumbs{margin-left:auto;display:flex;gap:14px;font-size:22px;font-weight:600;letter-spacing:.12em;color:var(--navy)}
+.crumbs span{background:#e8eef8;padding:8px 16px;border-radius:8px}
+.scene{position:absolute;left:110px;right:110px;top:170px;bottom:190px}
+[data-in]{opacity:0}
+.h1{font-size:30px;font-weight:700;letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin-bottom:44px}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center}
+.big{font-size:100px;font-weight:800;color:var(--navy);line-height:1.1}
+.sub{font-size:40px;color:var(--muted);margin-top:22px}
+.card{background:#fff;border-radius:26px;box-shadow:0 10px 40px rgba(11,31,51,.08);padding:40px 52px}
+.def{font-size:50px;line-height:1.4;font-weight:600;max-width:1500px}
+.def mark{background:var(--yellow);padding:0 10px;border-radius:8px}
+.pills{display:flex;gap:20px;margin-top:40px}
+.pill{font-size:30px;font-weight:600;padding:14px 26px;border-radius:999px;background:#e8eef8;color:var(--navy)}
+.tx{display:grid;grid-template-columns:1fr 90px 1fr 340px;align-items:center;gap:20px;background:#fff;border-radius:22px;padding:26px 36px;margin-bottom:22px;box-shadow:0 6px 24px rgba(11,31,51,.06);font-size:32px}
+.who{font-weight:700}.who small{display:block;font-size:24px;font-weight:500;color:var(--muted);margin-top:4px}
+.buy{color:var(--green)}.sell{color:var(--red)}
+.swap{font-size:44px;color:var(--muted);text-align:center}
+.oi{justify-self:end;display:flex;align-items:center;gap:16px;font-weight:700}
+.tag{padding:8px 18px;border-radius:12px;font-size:28px}
+.t-up{background:#dcfce7;color:var(--green)}.t-eq{background:#e8eef8;color:var(--navy)}.t-dn{background:#fee2e2;color:var(--red)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.vs .card h3{font-size:44px;margin-bottom:24px}
+.vs li{font-size:34px;line-height:1.5;margin-left:36px;color:#334}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.q{display:flex;align-items:center;gap:30px;background:#fff;border-radius:24px;padding:26px 34px;box-shadow:0 6px 24px rgba(11,31,51,.06);border-left:12px solid}
+.q h4{font-size:40px;margin-bottom:8px}.q p{font-size:28px;color:var(--muted)}
+.q .lab{font-size:26px;font-weight:700;letter-spacing:.06em}
+.chain{display:flex;gap:60px;align-items:flex-start}
+.oc{width:1060px}
+.oc .hd{display:grid;grid-template-columns:1fr 170px 1fr;font-size:24px;font-weight:700;letter-spacing:.1em;color:var(--muted);margin-bottom:10px}
+.oc .hd div:first-child{text-align:right;padding-right:20px}.oc .hd div:nth-child(2){text-align:center}.oc .hd div:last-child{padding-left:20px}
+.ocr{display:grid;grid-template-columns:1fr 170px 1fr;align-items:center;height:62px}
+.ocr .k{text-align:center;font-size:30px;font-weight:700;border-radius:10px;padding:6px 0}
+.ocr .k.res{background:#fee2e2;color:var(--red)}.ocr .k.sup{background:#dcfce7;color:var(--green)}
+.bw{display:flex;align-items:center;height:40px}
+.bw.l{justify-content:flex-end;padding-right:20px}.bw.r{padding-left:20px}
+.bar{height:36px;border-radius:6px;transform:scaleX(0)}
+.bw.l .bar{background:#4ade80;transform-origin:right}.bw.r .bar{background:#f87171;transform-origin:left}
+.bv{font-size:22px;color:var(--muted);margin:0 10px;font-variant-numeric:tabular-nums}
+.side{flex:1;display:flex;flex-direction:column;gap:22px}
+.note{font-size:30px;font-weight:700;padding:20px 26px;border-radius:18px}
+.n-r{background:#fee2e2;color:#991b1b}.n-s{background:#dcfce7;color:#166534}.n-p{background:var(--navy);color:#fff}
+.n-p small{display:block;font-size:22px;font-weight:500;opacity:.8;margin-top:6px}
+.illus{font-size:20px;color:var(--muted);margin-top:14px}
+.chk{font-size:46px;font-weight:600;margin-bottom:30px;display:flex;gap:24px;align-items:center}
+.chk b{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:var(--navy);color:#fff;font-size:34px}
+.cap{position:absolute;left:50%;bottom:50px;transform:translateX(-50%);max-width:1560px;background:rgba(11,31,51,.92);color:#fff;font-size:38px;line-height:1.35;font-weight:600;padding:20px 40px;border-radius:20px;text-align:center}
+.cap:empty{display:none}
+</style></head><body>
+<div id="stage">
+ <div class="top">
+  <div class="brand"><svg width="52" height="52" viewBox="0 0 52 52"><rect width="52" height="52" rx="12" fill="#0b1f33"/><polyline points="9,36 19,26 27,31 42,15" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Market Basics</div>
+  <div class="crumbs"><span>F&amp;O</span><span>DERIVATIVES</span></div>
+ </div>
+
+ <!-- 1 intro -->
+ <div class="scene" data-in="0" data-out="5.6"><div class="center">
+  <div class="h1" data-in="0.3">Trader's toolkit</div>
+  <div class="big" data-in="0.7">Open Interest (OI)</div>
+  <div class="sub" data-in="1.4">What it is, and what it really tells you</div>
+ </div></div>
+
+ <!-- 2 definition -->
+ <div class="scene" data-in="6" data-out="16.6">
+  <div class="h1" data-in="6.2">Definition</div>
+  <div class="card"><div class="def" data-in="6.8">Open Interest = total number of F&amp;O contracts that are <mark>still open</mark>, i.e. not yet squared off, exercised or expired.</div></div>
+  <div class="pills"><div class="pill" data-in="11">Futures</div><div class="pill" data-in="11.4">Options (each strike)</div><div class="pill" data-in="11.8">Counted per contract, not per side</div></div>
+ </div>
+
+ <!-- 3 how OI changes -->
+ <div class="scene" data-in="17" data-out="37.6">
+  <div class="h1" data-in="17.2">How OI changes</div>
+  <div class="tx" data-in="20.7"><div class="who buy">A buys<small>opens new long</small></div><div class="swap">⇄</div><div class="who sell">B sells<small>opens new short</small></div><div class="oi">OI 0 → 1 <span class="tag t-up">+1</span></div></div>
+  <div class="tx" data-in="25.9"><div class="who buy">C buys<small>opens new long</small></div><div class="swap">⇄</div><div class="who sell">A sells<small>closes old long</small></div><div class="oi">OI 1 → 1 <span class="tag t-eq">no change</span></div></div>
+  <div class="tx" data-in="32.8"><div class="who buy">B buys<small>covers old short</small></div><div class="swap">⇄</div><div class="who sell">C sells<small>closes old long</small></div><div class="oi">OI 1 → 0 <span class="tag t-dn">−1</span></div></div>
+ </div>
+
+ <!-- 4 OI vs volume -->
+ <div class="scene" data-in="38" data-out="47.6">
+  <div class="h1" data-in="38.2">OI ≠ Volume</div>
+  <div class="vs">
+   <div class="card" data-in="39"><h3>Volume</h3><ul><li>Every contract traded today</li><li>Resets to zero each day</li><li>Shows activity</li></ul></div>
+   <div class="card" data-in="42.5" style="border:3px solid var(--blue)"><h3 style="color:var(--blue)">Open Interest</h3><ul><li>Positions still open</li><li>Carries forward day to day</li><li>Shows money staying in</li></ul></div>
+  </div>
+ </div>
+
+ <!-- 5 price + OI matrix -->
+ <div class="scene" data-in="48" data-out="71.6">
+  <div class="h1" data-in="48.2">Read OI with price</div>
+  <div class="grid">
+   <div class="q" data-in="53.3" style="border-color:var(--green)"><svg data-mini="up,up" width="150" height="110"></svg><div><div class="lab" style="color:var(--green)">PRICE ↑ · OI ↑</div><h4>Long buildup</h4><p>Fresh buying · bullish</p></div></div>
+   <div class="q" data-in="58.4" style="border-color:var(--red)"><svg data-mini="down,up" width="150" height="110"></svg><div><div class="lab" style="color:var(--red)">PRICE ↓ · OI ↑</div><h4>Short buildup</h4><p>Fresh selling · bearish</p></div></div>
+   <div class="q" data-in="63.9" style="border-color:#65a30d"><svg data-mini="up,down" width="150" height="110"></svg><div><div class="lab" style="color:#65a30d">PRICE ↑ · OI ↓</div><h4>Short covering</h4><p>Shorts exiting · weak bullish</p></div></div>
+   <div class="q" data-in="67.9" style="border-color:var(--amber)"><svg data-mini="down,down" width="150" height="110"></svg><div><div class="lab" style="color:var(--amber)">PRICE ↓ · OI ↓</div><h4>Long unwinding</h4><p>Longs exiting · weak bearish</p></div></div>
+  </div>
+ </div>
+
+ <!-- 6 option chain -->
+ <div class="scene" data-in="72" data-out="87.6">
+  <div class="h1" data-in="72.2">OI in the option chain</div>
+  <div class="chain">
+   <div class="oc" data-in="72.6">
+    <div class="hd"><div>PUT OI</div><div>STRIKE</div><div>CALL OI</div></div>
+    <div id="rows"></div>
+    <div class="illus">Illustrative data (contracts in lakh)</div>
+   </div>
+   <div class="side">
+    <div class="note n-r" data-in="76.5">Highest Call OI → 23,200<br>often acts as resistance</div>
+    <div class="note n-s" data-in="79.8">Highest Put OI → 22,800<br>often acts as support</div>
+    <div class="note n-p" data-in="82.6">PCR = Put OI ÷ Call OI ≈ 1.03<small>Quick read on sentiment</small></div>
+   </div>
+  </div>
+ </div>
+
+ <!-- 7 caveats -->
+ <div class="scene" data-in="88" data-out="96.6">
+  <div class="h1" data-in="88.2">Before you trade on it</div>
+  <div class="chk" data-in="89"><b>1</b>OI isn't a signal on its own</div>
+  <div class="chk" data-in="91"><b>2</b>Track the <u>change</u> in OI, not just the total</div>
+  <div class="chk" data-in="93"><b>3</b>Confirm with price, volume and risk management</div>
+ </div>
+
+ <!-- 8 outro -->
+ <div class="scene" data-in="97" data-out="999"><div class="center">
+  <div class="big" data-in="97.2" style="font-size:84px">Open Interest, decoded.</div>
+  <div class="sub" data-in="98">Follow for more market basics</div>
+ </div></div>
+
+ <div class="cap" id="cap"></div>
+</div>
+<script>
+// option chain rows
+const OC=[[22700,92,18],[22800,128,24],[22900,104,41],[23000,71,62],[23100,45,88],[23200,22,135],[23300,15,96]];
+const MAX=140;document.getElementById('rows').innerHTML=OC.map(([k,p,c],i)=>
+ `<div class="ocr"><div class="bw l"><span class="bv">${p}</span><div class="bar" data-grow="${73+i*0.15}" style="width:${p/MAX*360}px"></div></div>
+  <div class="k" ${k==23200?'data-res="76.5"':''} ${k==22800?'data-sup="79.8"':''}>${k.toLocaleString('en-IN')}</div>
+  <div class="bw r"><div class="bar" data-grow="${73+i*0.15}" style="width:${c/MAX*360}px"></div><span class="bv">${c}</span></div></div>`).join('');
+// mini charts: price line + OI bars
+document.querySelectorAll('[data-mini]').forEach(s=>{const[pr,oi]=s.dataset.mini.split(',');
+ const ys=pr=='up'?[60,52,56,40,30,18]:[18,28,24,40,50,62];
+ const hs=oi=='up'?[14,20,26,32,40,48]:[48,40,32,26,20,14];
+ const col=pr=='up'?'#16a34a':'#dc2626';
+ s.innerHTML=hs.map((h,i)=>`<rect x="${8+i*24}" y="${108-h}" width="16" height="${h}" rx="3" fill="#93c5fd"/>`).join('')+
+ `<polyline points="${ys.map((y,i)=>`${16+i*24},${y}`).join(' ')}" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;});
+const CAPS=[
+ [0,6,"Open Interest is one of the most watched numbers in F&O trading. Let's break down what it really tells you."],
+ [6,17,"Open Interest is the total number of futures or options contracts that are still open, meaning they haven't been squared off, exercised or expired yet."],
+ [17,38,"Every contract has a buyer and a seller. When a new buyer and a new seller trade, OI goes up by one. When an existing holder passes the position to a new trader, OI stays the same. When both sides close existing positions, OI goes down by one."],
+ [38,48,"Don't confuse OI with volume. Volume counts every contract traded today and resets daily. OI counts positions still open, and carries forward."],
+ [48,72,"The real signal comes from reading OI with price. Price up and OI up is long buildup: fresh buying. Price down and OI up is short buildup: fresh selling. Price up and OI down is short covering. Price down and OI down is long unwinding."],
+ [72,88,"In the option chain, the strike with the highest call OI often acts as resistance, and the strike with the highest put OI often acts as support. The put-call ratio, put OI divided by call OI, gives a quick read on sentiment."],
+ [88,97,"But remember: OI isn't a signal on its own. Watch the change in OI, confirm with price and volume, and manage your risk."],
+ [97,102,"That's Open Interest in under two minutes. Follow for more market basics."]];
+const CH=[];for(const[a,b,t]of CAPS){const parts=t.match(/[^.!?]+[.!?]+(\s|$)/g)||[t];const m=[];
+ for(const p of parts){if(m.length&&m[m.length-1].length<25)m[m.length-1]+=p;else m.push(p)}
+ const tot=m.reduce((s,p)=>s+p.length,0);let x=a;for(const p of m){const d=(b-a)*p.length/tot;CH.push([x,x+d,p.trim()]);x+=d}}
+const ease=v=>v<0?0:v>1?1:1-Math.pow(1-v,3);
+function setTime(t){
+ document.querySelectorAll('[data-in]').forEach(el=>{const i=+el.dataset.in,o=el.dataset.out?+el.dataset.out:1e9;
+  const p=Math.min(ease((t-i)/0.45),ease((o-t)/0.45));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*24}px)`;});
+ document.querySelectorAll('[data-grow]').forEach(el=>el.style.transform=`scaleX(${ease((t-el.dataset.grow)/0.9)})`);
+ document.querySelectorAll('[data-res]').forEach(el=>el.classList.toggle('res',t>=+el.dataset.res));
+ document.querySelectorAll('[data-sup]').forEach(el=>el.classList.toggle('sup',t>=+el.dataset.sup));
+ const c=CH.find(c=>t>=c[0]&&t<c[1]);document.getElementById('cap').textContent=c?c[2]:'';
+}
+window.DURATION=102;setTime(0);
+</script></body></html>
