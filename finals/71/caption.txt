@@ -1,0 +1,15 @@
+🪙 Drop a coin on a tiled floor. Will it touch a line?
+
+Q (XAT 2018): A coin of radius 3 cm falls at random on a floor of square tiles of side 10 cm. What is the probability that it lands completely inside one tile?
+
+Don't track the whole coin. Track only its centre: it has to stay 3 cm away from every edge.
+
+Trap hint: cut the 3 cm from only one side, and you land on option C instead of E…
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise for free on catclub.in. The Error Log keeps every question you got wrong, so you see where you lose marks.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#XAT #XATprep #CAT2027 #Probability #XATQuant #PYQ #QuantTricks #MBAprep #SNAP #NMAT
