@@ -1,0 +1,17 @@
+🧮 Don't expand. Estimate.
+
+If x + 1 = x² and x > 0, then 2x⁴ is? All four options have √5 in them.
+
+x² = x + 1 does half the work for you.
+Estimate √5, estimate x, then turn every option into a number.
+The options that are far off eliminate themselves.
+
+Round √5 down to just 2, and two options look the same. That's the trap that sends you to option B.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and keep every mistake in one place with CATclub's Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #Algebra #CATPYQ #QuantTricks #DontCalculate #MBAprep #CATexam #CATclub

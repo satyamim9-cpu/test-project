@@ -1,0 +1,17 @@
+⚽ 3 + 4 = 7? Not here.
+
+A 4 cm ball sits on a hollow cylinder that is 3 cm tall with volume 9π. How high is the top of the ball from the base? (TITA)
+
+Find the cylinder's radius from its volume first.
+The opening is narrower than the ball, so the ball doesn't fall in, but it doesn't sit flat either.
+One right triangle gives you the missing height.
+
+Stack 3 + 4 and you type 7. That's the trap.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and revisit every wrong answer in CATclub's Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #Mensuration #Geometry #CATPYQ #TITA #MBAprep #CATexam #CATclub

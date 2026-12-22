@@ -1,0 +1,17 @@
+🪞 Mirror at 5, not at 0.
+
+f(5 + x) = f(5 − x) for every real x, and f(x) = 0 has four distinct real roots. Sum of the roots?
+
+The graph is a mirror image about the line x = 5.
+So every root r has a partner on the other side of 5.
+Pair them up before you add anything.
+
+Put the mirror at x = 0 out of habit, and you land on option A instead of D.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT functions for free on catclub.in, and let CATclub's AI Mentor tell you what to fix next.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #Functions #CATPYQ #QuantTricks #MBAprep #IIM #CATexam #CATclub
