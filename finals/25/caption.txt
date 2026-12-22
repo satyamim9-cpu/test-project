@@ -1,0 +1,16 @@
+🔍 The answer was in the question.
+
+XAT 2023 quant: a small jar (water : lime : sugar = 90 : 7 : 3) and a glass of water and sugar are mixed in a bigger jar at 85 : 5 : 10. What percentage of the bigger jar is water?
+
+Read the last line twice. Which container is the question asking about?
+Before you start scaling ratios, check whether you need to.
+
+Trap: one option is the right answer to a different question, about a different container.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise XAT quant for free on catclub.in, and keep every mistake in your Error Log so you can revisit it and learn from it.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#XAT2027 #XATprep #XAT #XATquant #Mixtures #Ratios #XATPYQ #MBAprep #catclub #CAT2027
