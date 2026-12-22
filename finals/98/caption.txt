@@ -1,0 +1,15 @@
+Areas 1 : 2 : 4. Lengths too? 📐
+
+CAT 2023 PYQ: rectangle ABCD (AB = 9, BC = 6). P and Q on BC make ABP, APQ and AQCD with areas in a GP, and AQCD is 4 times ABP. Find BP : PQ : QC.
+
+The key: 4 times means a GP ratio of 2. Draw the diagonal AC. Triangles that share the same height from A split their bases in the same ratio as their areas.
+
+Trap alert ⚠️ Copy the areas straight onto the lengths and you land on option B instead of C.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT geometry for free on catclub.in, then use the Error Log to revisit your mistakes and learn from them.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Geometry #CATPYQ #MBAPrep #CAT2023 #QuantTricks #XAT #SNAP

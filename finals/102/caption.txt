@@ -1,0 +1,15 @@
+Profit + loss. One cross. ✖️
+
+CAT 2020 PYQ (easy): ₹50,000 is spent on a desktop and a laptop. The desktop sells at a 20% profit, the laptop at a 10% loss, and overall there's a 2% profit. Find the price of the desktop.
+
+The key: alligation. Put −10, +2 and +20 on a number line. Each item takes the opposite distance, and that gives the split.
+
+Trap alert ⚠️ Flip the ratio and you type the laptop's price instead of the desktop's.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT profit and loss for free on catclub.in, then use the Error Log to revisit your mistakes and learn from them.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #ProfitAndLoss #Alligation #CATPYQ #MBAPrep #CAT2020 #NMAT #SNAP

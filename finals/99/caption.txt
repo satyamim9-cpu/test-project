@@ -1,0 +1,15 @@
+Two ships. Don't add speeds. 🚢
+
+CAT 2022 PYQ (easy): two ships meet mid-ocean. One goes south, the other goes west. Two hours later they are 60 km apart. One ship is 6 km/h faster. Find the slower ship's speed.
+
+The key: south and west are not opposite. They make a right angle, so 60 km is the long side of a right triangle. Halve everything and try a famous triple.
+
+Trap alert ⚠️ Add the speeds as if they went opposite ways and you get 12, option A.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT time, speed and distance for free on catclub.in, and track your accuracy topic by topic on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #TimeSpeedDistance #CATPYQ #MBAPrep #CAT2022 #QuantTricks #NMAT #SNAP
