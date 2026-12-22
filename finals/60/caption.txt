@@ -1,0 +1,16 @@
+📉 Plug in 0? Wrong minimum.
+
+CAT 2021 Slot 2: for all real x, find the range of f(x) = (x² + 2x + 4)/(2x² + 4x + 9).
+
+The trick: write f(x) as ½ minus something over the denominator.
+Then all you need is the smallest the denominator can get, and where it goes as x grows.
+
+⚠️ Get the value right but the bracket wrong… and you land on option D instead of C.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT quant for free on catclub.in. CATclub's Error Log keeps every mistake in one place, so you can revisit it and learn from it.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #Functions #Algebra #CATPYQ #MBAprep #CATexam #QuantTricks #catclub
