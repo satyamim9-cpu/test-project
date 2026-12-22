@@ -1,0 +1,17 @@
+30% of the votes. Still not the winner 🗳️
+
+CAT 2022 (Slot 2): 80% of registered voters vote. One candidate gets 30% of the votes cast, the other three split the rest 1 : 2 : 3, and the winner leads the runner-up by 2512. How many registered voters?
+
+The key: work in percentages of the votes cast first.
+Split the remaining 70% into 6 parts and check who really has the biggest share.
+The gap between the top two is a percentage of the votes cast, not of registered voters.
+
+The trap: stop at the votes cast and you pick option C instead of D.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT percentages for free on catclub.in. Revisit every mistake in your Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPYQ #CATQuant #Percentages #CATPreparation #MBAPrep #QuantTricks #XAT #SNAP #CATclub

@@ -1,0 +1,17 @@
+16 to 14. So 8 : 7? 🍿
+
+CAT 2017 (Slot 1): popcorn packets are 7 : 17 : 16, chips packets 6 : 15 : 14, and the two totals are equal. Find jumbo popcorn : jumbo chips.
+
+The key: a "part" of popcorn and a "part" of chips are not the same size.
+Turn each jumbo share into a fraction of its own total.
+Equal totals × the same fraction = the same number of packets.
+
+The trap: compare 16 with 14 directly and you pick option B instead of A.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT ratio questions for free on catclub.in. Get personalised coaching tips from AI Mentor.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPYQ #CATQuant #RatioAndProportion #QuantTricks #CATPreparation #MBAPrep #XAT #SNAP #CATclub
