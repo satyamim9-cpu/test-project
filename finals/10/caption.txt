@@ -1,0 +1,16 @@
+5:55. A straight line? No. 🕔
+
+An easy SNAP 2024 question: what is the angle between the hour hand and the minute hand at 5:55?
+
+The minute hand moves 6° a minute.
+The hour hand moves too: half a degree every minute. It doesn't wait at 5.
+
+Leave the hour hand frozen on 5, and you land on C (180°) instead of B.
+
+Drop your answer and your time in the comments 👇
+
+Practise SNAP questions for free on catclub.in, and revisit every mistake in your Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more breakdowns.
+
+#SNAP #SNAP2026 #SNAPTest #ClockQuestions #QuantTricks #MBAEntrance #NMAT #CAT2027 #LogicalReasoning #CATclub

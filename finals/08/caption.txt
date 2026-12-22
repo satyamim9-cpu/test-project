@@ -1,0 +1,16 @@
+Same length. Same value? 🤔
+
+XAT 2025: a rare-metal beam's value is proportional to the square of its length. It breaks into two pieces in the ratio 4 : 9. Gain or loss?
+
+The key idea: value goes with the square, so compare 13² with 4² + 9².
+The squares of the parts always add up to less than the square of the whole.
+
+Careful with the last step: one option is the value that's left, not the value lost. Pick it, and you land on D instead of B.
+
+Drop your answer and your time in the comments 👇
+
+Practise XAT Quant PYQs for free on catclub.in, and track your accuracy topic by topic on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#XAT #XAT2027 #XATQuant #XATPreparation #RatioAndProportion #MBAEntrance #CAT2027 #QuantTricks #PYQ #CATclub

@@ -1,0 +1,16 @@
+MBA → ZYN. Crack the code. 🔤
+
+An easy SNAP-style coding question: if MBA is written as ZYN, how is SNAP written?
+
+The key idea: pair each letter with its opposite (A ↔ Z, B ↔ Y, M ↔ N). Each pair adds up to 27.
+Then check the order.
+
+Get the letters right but skip one step, and you land on A instead of B.
+
+Drop your answer and your time in the comments 👇
+
+Practise SNAP reasoning for free on catclub.in, and let the AI Mentor tell you what to practise next.
+
+📌 Save this for revision, and follow @catclub_in for more breakdowns.
+
+#SNAP #SNAP2026 #SNAPTest #CodingDecoding #LogicalReasoning #ReasoningTricks #NMAT #CAT2027 #MBAEntrance #CATclub
