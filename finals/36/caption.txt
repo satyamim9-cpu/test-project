@@ -1,0 +1,17 @@
+1001 cracks this remainder 🔢
+
+CAT 2024: if 10^68 is divided by 13, what is the remainder?
+
+1001 = 7 × 11 × 13, so 1000 leaves −1.
+Write 10^68 as (10³)²² × 10².
+The rest is one small division.
+
+Keep the minus sign by mistake and you land on option D instead of C.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT remainders for free on catclub.in, and track your number system accuracy on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATquant #NumberSystem #Remainders #CAT2024 #CATPYQ #QuantTricks #MBAprep #CATclub

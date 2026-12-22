@@ -1,0 +1,17 @@
+Double speed. Half the bikes? No. 🚴🏍️
+
+CAT 2019: a cyclist goes A → B from 10 to 11. From 10:01 a motorcycle leaves A every minute, and 45 reach B by 11. If the cyclist doubles his speed, how many motorcycles reach B by the time he does?
+
+Find one bike's ride time first.
+Then the cyclist's new arrival time.
+Then the latest start that still makes it.
+
+Halve the 45 and you land on option D instead of C.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT time, speed and distance for free on catclub.in, and revisit every miss in your Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATquant #TimeSpeedDistance #CAT2019 #CATPYQ #QuantTricks #MBAprep #XAT #CATclub
