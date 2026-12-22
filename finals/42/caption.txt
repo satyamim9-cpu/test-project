@@ -1,0 +1,15 @@
+Can't exceed 5. Average still 5? 📊
+
+The average of 30 integers is 5. Exactly 20 of them do not exceed 5. What is the highest possible average of these 20?
+
+"Exactly 20" means the other 10 must be above 5, and integers above 5 start at 6. Picture the bars and see who gives up what.
+
+Answer 5 and you've missed the word "exactly". Option B is waiting for you.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT averages for free on catclub.in, and see your accuracy topic by topic on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Averages #CATPYQ #Arithmetic #MBAPrep #XAT #SNAP #CATclub

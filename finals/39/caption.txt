@@ -1,0 +1,15 @@
+A quadratic in disguise. How many real roots? 🎭
+
+Find the number of distinct real roots of (x + 1/x)² − 3(x + 1/x) + 2 = 0.
+
+Put t = x + 1/x and it becomes a plain quadratic in t. But t can't take every value: for real x, x + 1/x is never between −2 and 2.
+
+Count roots without checking that, and you type the wrong number in a TITA box.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT quadratic equations for free on catclub.in, and revisit every wrong answer in your Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Quadratics #CATPYQ #Algebra #MBAPrep #XAT #SNAP #CATclub
