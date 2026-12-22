@@ -1,0 +1,16 @@
+📐 One angle. That's enough.
+
+CAT 2021 PYQ: in triangle ABC, ∠C = 50°. D is on AB, E on AC and F on BC, with AD = DE and BD = DF. Find ∠FDE.
+
+💡 Two isosceles triangles meet at D. Call ∠A = x and ∠B = y.
+Then use the straight line at D.
+
+⚠️ Stop at the two angles at D (ADE + BDF)… and you mark option A instead of B.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT geometry for free on catclub.in. Track your geometry accuracy on CATclub's Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Geometry #Triangles #CATPYQ #MBAPrep #IIM #XAT #SNAP #NMAT

@@ -1,0 +1,16 @@
+📈 Up 20 points. Not up 20%.
+
+CAT 2023 PYQ: Gita sells A and B at the same price, with a 20% profit on A and a 10% loss on B. She raises both prices equally until B makes a 10% profit. A's profit is nearest to?
+
+💡 Pick one price that suits both percentages. Find each cost first, then the new price.
+Percentage points are not percent change.
+
+⚠️ "B went from −10% to +10%, so the price rose 20%"… and you land on option C instead of B.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT profit and loss for free on catclub.in. CATclub's AI Mentor gives you personalised coaching tips from your practice.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #ProfitAndLoss #Percentages #CATPYQ #MBAPrep #IIM #XAT #SNAP #NMAT
