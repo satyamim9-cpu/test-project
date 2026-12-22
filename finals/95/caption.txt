@@ -1,0 +1,17 @@
+4 left out. Except in 11s. 🧮
+
+CAT 2022: fewer than 5000 students. Teams of 9, 10, 12 or 25 always leave 4 out. Teams of 11 leave nobody out. What's the maximum number of teams of 12?
+
+Same remainder for every team size? Then N minus that remainder is a common multiple.
+Find the LCM, write N in one form, and list every value below 5000.
+The 11 condition decides which one is real.
+
+Stop at the first number and skip the 11 check, and you type 75 instead of the right answer.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT number system for free on catclub.in, and let the AI Mentor tell you what to practise next.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #NumberSystem #HCFandLCM #CATPYQ #MBAprep #XAT #SNAP #NMAT
