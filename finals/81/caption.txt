@@ -1,0 +1,17 @@
+x < 3 changes the answer. 📉
+
+CAT 2022 (Slot 3): the minimum possible value of (x² − 6x + 10)/(3 − x), for x < 3, is?
+A 1/2 · B −1/2 · C 2 · D −2
+
+Complete the square on top and split the fraction.
+Then ask one question: is 3 − x positive or negative? The condition x < 3 decides it.
+
+Ignore x < 3… and you land on option D.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and keep every mistake in one place with the Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #MaximaMinima #AMGM #Algebra #CATPYQ #MBAPrep #IIM #XAT

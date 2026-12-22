@@ -1,0 +1,16 @@
+74 students. One line solves it. 🔵
+
+CAT 2018 (Slot 1, TITA): 74 students each study at least one of H, E and P. 10 study all three, 20 study H and E but not P, and everyone who studies P also studies H or E. If H = E, how many study H?
+
+Put the 10 in the centre and the 20 in "H and E only". P-only is 0.
+The other four regions hold 74 − 30 = 44, and "H = E" tells you how they split.
+
+Forget the 10 in the centre… and you type 42.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and see your accuracy topic by topic on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #SetTheory #VennDiagram #CATPYQ #MBAPrep #IIM #XAT #SNAP
