@@ -1,0 +1,15 @@
+One word decides the count. 🔢
+
+XAT 2026: how many solutions (x, y, z) of x + y² + z³ = 50 exist, where x, y and z are positive integers?
+
+Start with the biggest power. z³ must stay below 50, so only a few values of z work. Then count the values of y for each one.
+
+Trap hint: forget what "positive" rules out, and you count one solution too many… landing on A instead of C.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise XAT quant for free on catclub.in, and revisit your mistakes in the Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#XAT #XAT2027 #XATQuant #NumberSystem #QuantPrep #CAT2027 #MBAprep #CATprep #MBAentrance #CATclub

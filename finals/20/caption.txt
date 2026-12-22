@@ -1,0 +1,15 @@
+Its slice shrank. Its sales grew. 🥧📈
+
+SNAP-style DI: phone sales were 4 lakh in 2023 and 6 lakh in 2024. Brand X's share fell from 25% to 20%. By what percent did Brand X's sales change?
+
+A pie chart shows shares, not sales. When two pies have different totals, turn the percentages into real numbers before you compare them.
+
+Trap hint: compare the shares instead of the sales, and you land on B instead of C.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise SNAP data interpretation for free on catclub.in, and let the AI Mentor tell you what to practise next.
+
+📌 Save this for revision, and follow @catclub_in for more breakdowns like this.
+
+#SNAP #CAT2027 #DataInterpretation #DILR #PieChart #MBAprep #CATprep #MBAentrance #NMAT #CATclub
