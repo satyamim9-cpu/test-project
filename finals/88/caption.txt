@@ -1,0 +1,17 @@
+🔷 The square hiding in an octagon
+
+A regular octagon has sides of 6 cm. What is the area of the square ACEG? (CAT 2024 Slot 3 PYQ)
+
+Every interior angle of a regular octagon is 135°.
+The square's side is the diagonal AC, so look at triangle ABC and use the cosine rule.
+The square's area is simply AC².
+
+Trap: one option is the area of the whole octagon, not the square inside it. Pick that and you land on B instead of C.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and see which topics need work on CATclub's Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #Geometry #CATPYQ #MBAprep #IIM #catclub #QuantTricks #MBAentrance

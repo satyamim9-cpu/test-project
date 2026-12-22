@@ -1,0 +1,17 @@
+⏱️ Same tank. Two timelines.
+
+Pipe A fills a tank and pipe B drains it. A at 2 pm, B at 3 pm: full at 10 pm. B at 4 pm instead: full at 6 pm. Without B, how many minutes does A take? (CAT 2021 Slot 2 PYQ)
+
+Both cases fill the same tank, so set them equal: 8A − 7B = 4A − 2B.
+That one line links A and B.
+Watch the units: 2.4 hours is not 2 h 40 min.
+
+Trap: a clock time is not a duration. Mix up "when" and "how long" and you pick D instead of C.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and keep mistakes like this in CATclub's Error Log to revisit.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #PipesAndCisterns #TimeAndWork #CATPYQ #MBAprep #IIM #catclub #MBAentrance

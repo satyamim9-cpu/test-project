@@ -1,0 +1,16 @@
+📊 Fewer attempts. More marks?
+
+A attempts 20 MCQs at 50% accuracy. B attempts 15 at 80%. With CAT's +3 / −1 marking, who scores more?
+
+For MCQs, your score = 4 × correct − attempts.
+So every extra attempt adds marks only when your accuracy holds up.
+
+Trap: "more attempts = more marks" sounds right, until the negative marks catch up.
+
+Drop your answer in the comments 👇 Are you an A or a B?
+
+Track your attempts and accuracy for every topic on CATclub's Performance page. Practise for free on catclub.in.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATstrategy #CATexam #MockTests #Accuracy #MBAprep #IIM #catclub #MBAentrance

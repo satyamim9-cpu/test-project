@@ -1,0 +1,17 @@
+🚣 Find the river first.
+
+Rita and Sneha row at 5 and 6 km/h in still water. Sneha takes 48 min more to row 14 km upstream than downstream, and Rita rows out and back in 100 min. What total distance does Rita cover? (CAT 2025 Slot 2 PYQ, TITA)
+
+Upstream speed = boat − river. Downstream speed = boat + river.
+Find the river speed from Sneha's 48-minute gap first.
+Then Rita's round trip falls into place.
+
+Trap: the question asks for the total distance. Stop at one way and your TITA answer is half of what it should be.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and let CATclub's AI Mentor turn your practice into coaching tips.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATQuant #BoatsAndStreams #TSD #CATPYQ #MBAprep #IIM #catclub #MBAentrance
