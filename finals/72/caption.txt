@@ -1,0 +1,15 @@
+🧩 Same keyword. Wrong sentence.
+
+Q (CAT 2024 Slot 3, odd sentence out): Five sentences on forecasting, and three of them mention intelligence. Which one doesn't belong?
+
+Find the tightest link first: "the latter" needs two groups right before it. Then ask what each sentence is really about.
+
+Trap hint: keyword matching throws out the sentence that never says "intelligence"… but that one opens the argument.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT VARC for free on catclub.in, and see your accuracy topic by topic on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more VARC breakdowns.
+
+#CAT2027 #CATprep #VARC #CATVARC #OddOneOut #VerbalAbility #PYQ #MBAprep #XAT #SNAP

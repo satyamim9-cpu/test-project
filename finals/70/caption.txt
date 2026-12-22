@@ -1,0 +1,15 @@
+🎈 20 balloons. 4 children. No odd counts.
+
+Q (CAT 2022 Slot 1, TITA): In how many ways can 20 identical balloons be given to 4 children so that every child gets some and no child gets an odd number?
+
+"No odd numbers" means the balloons always move in twos. Pair them up first, and it becomes a dividers-in-gaps count.
+
+Trap hint: forget "every child gets some", and you count 286 ways instead…
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT quant PYQs for free on catclub.in. Stuck on a step? AI Mentor explains it step by step.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATquant #PermutationsAndCombinations #PYQ #QuantTricks #MBAprep #XAT #SNAP #NMAT
