@@ -1,0 +1,15 @@
+100 cheques. Max ₹500s? 💸
+
+A donation box takes only ₹100, ₹250 and ₹500 cheques. It holds exactly 100 cheques worth ₹15,250. What is the maximum possible number of ₹500 cheques?
+
+Two equations, three unknowns. Knock one variable out, then remember: cheques come only in whole numbers. That one fact does all the work.
+
+Stop at the biggest number the inequality allows, and you type the trap.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and track your accuracy topic by topic on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATquant #LinearEquations #CATexam #MBAprep #IIM #CATclub #XAT #NMAT

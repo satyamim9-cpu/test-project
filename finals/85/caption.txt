@@ -1,0 +1,15 @@
+Two swaps. One square root. ☕
+
+Some coffee in a jar is swapped for cocoa (mixture P), then the same amount is swapped again (mixture Q). In Q, coffee : cocoa = 16 : 9. What is cocoa in P : cocoa in Q?
+
+Only one thing keeps shrinking by the same fraction every swap. Find it, and the square root tells you everything.
+
+Take the square root of the wrong quantity, and you land on a very tempting option.
+
+How many seconds did it take you? Drop your answer and your time in the comments 👇
+
+Practise CAT quant for free on catclub.in, and let the AI Mentor turn your practice into coaching tips.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATprep #CATquant #Mixtures #Alligation #CATexam #MBAprep #IIM #CATclub #XAT
