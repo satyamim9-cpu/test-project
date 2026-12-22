@@ -1,0 +1,15 @@
+√ Surd in the power? Flip it.
+
+CAT 2020 PYQ: If x = 4096^(7+4√3), which option equals 64?
+
+4096 = 64², and (7+4√3)(7−4√3) = 49 − 48 = 1. So 1/(7+4√3) flips straight into 7 − 4√3.
+
+Skip the "64²" step and you pick the option that gives 4096, not 64.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT algebra for free on catclub.in, and see which topics need work on CATclub's Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Surds #Indices #CATPYQ #MBAPrep #XAT #SNAP #NMAT

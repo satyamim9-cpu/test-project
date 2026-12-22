@@ -1,0 +1,15 @@
+🔺 The hidden square in the corner
+
+CAT 2021 PYQ: A circle of diameter 8 is inscribed in a right triangle ABC (∠B = 90°) with BC = 10. Find the area.
+
+At the right angle, the two radii and the two tangents form a square of side r. Tangents from one point are equal, so every side splits into lengths you already know.
+
+Treat BC = 10 as the hypotenuse and you reach for 6-8-10… but that triangle's circle is far too small.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT geometry PYQs for free on catclub.in, and track your topic-wise accuracy on CATclub's Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Geometry #CATPYQ #MBAPrep #IIM #XAT #SNAP #NMAT

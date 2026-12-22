@@ -1,0 +1,15 @@
+💸 Off by ₹8. Zero marks.
+
+CAT 2023 PYQ (asked again in CAT 2024): Anil invests ₹22,000 for 6 years at 4% p.a., compounded half-yearly. Sunil uses the same scheme for 5 years, then 10% simple interest for 1 more year. Same final amount. What did Sunil invest?
+
+Half-yearly means 2% per half-year. Set the two amounts equal and don't calculate 1.02¹²: the common power cancels.
+
+Miss the word "half-yearly" and you land just ₹8 away from the answer. In a TITA question, that's zero marks.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT arithmetic for free on catclub.in, and let CATclub's AI Mentor turn your practice into coaching tips.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #CompoundInterest #Arithmetic #CATPYQ #MBAPrep #XAT #SNAP #NMAT
