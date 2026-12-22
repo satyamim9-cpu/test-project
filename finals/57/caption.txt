@@ -1,0 +1,17 @@
+Three mods. Zero cases. 📏
+
+CAT 2021 PYQ: how many integers n satisfy |n − 60| < |n − 100| < |n − 20|?
+
+|n − a| is just the distance from n to a.
+"Closer to 60 than to 100" means n is on 60's side of the midpoint.
+Do the same for the second part, then count the integers that are left.
+
+Count the two boundary points as well, and you pick the wrong option. The signs are strict. 
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT inequalities for free on catclub.in and check your topic-wise accuracy on the Performance page.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #CATPYQ #Modulus #Inequalities #QuantTricks #MBAPrep #IIM #catclub

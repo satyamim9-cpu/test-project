@@ -1,0 +1,17 @@
+15 factors. Find the second. 🔢
+
+CAT 2023 PYQ (TITA): the sum of the first two natural numbers, each having 15 factors (including 1 and the number itself), is?
+
+If N = p^a × q^b, the number of factors is (a + 1)(b + 1).
+15 = 3 × 5, so the powers are 2 and 4.
+Picture the factors as a grid: 5 columns × 3 rows = 15 boxes.
+
+The first number is quick. For the second, swapping the powers beats moving to the next prime. Keep 2⁴ and switch to 5², and you land on the trap.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT number system for free on catclub.in, and revisit every miss in your Error Log.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #CATPYQ #NumberSystem #Factors #QuantTricks #MBAPrep #IIM #catclub

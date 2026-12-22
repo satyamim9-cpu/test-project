@@ -1,0 +1,17 @@
+It gives a sum. It asks a term. 🎯
+
+CAT 2019 PYQ (TITA): if a1 + a2 + … + an = 3(2^(n+1) − 2) for every n ≥ 1, find a11.
+
+The left side is a running total, not a single term.
+One term = (sum up to n) − (sum up to n − 1).
+Let the −2s cancel and the arithmetic is quick.
+
+Stop at n = 11 and you type the whole stack, not the 11th block. That's the trap.
+
+Drop your answer and your time in the comments 👇
+
+Practise CAT sequences and series for free on catclub.in, and let the AI Mentor tell you what to fix next.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #CATPYQ #Sequences #Progressions #QuantTricks #MBAPrep #IIM #catclub
