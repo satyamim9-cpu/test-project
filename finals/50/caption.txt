@@ -1,0 +1,16 @@
+👷 Bimal's speed? Not needed.
+
+CAT 2019 (Slot 2): Anil (20 days) starts a job, Sunil (40 days) joins after 3 days, and Bimal joins later and does 10% of the job. How many days did the job take?
+
+Take the job as 40 units: Anil does 2 a day, Sunil does 1.
+Bimal's 10% is just 4 units, so his speed never matters. Count what Anil and Sunil have to cover.
+
+Start Sunil's clock from day 1… and you land on option B instead of A.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT time and work PYQs for free on catclub.in, and use the Error Log to revisit every question you miss.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #TimeAndWork #QuantTricks #CATPYQ #MBAPrep #XAT #SNAP #NMAT

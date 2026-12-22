@@ -1,0 +1,17 @@
+🧮 25 sums. Add none.
+
+CAT 2022 (Slot 2): In the AP 3, 7, 11, …, Aₙ is the sum of the first n terms. Find (1/25) × (A₁ + A₂ + … + A₂₅).
+
+Don't add 25 sums. Write Aₙ = 2n² + n, then run two checks on the options:
+✔️ Should the answer be odd or even?
+✔️ Does the 26 inside Σn and Σn² leave a factor of 13?
+
+Forget the "+ n"… and you land on option B instead of C.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT quant PYQs for free on catclub.in, and use the Error Log to revisit every question you miss.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #QuantTricks #ArithmeticProgression #CATPYQ #MBAPrep #XAT #SNAP #NMAT

@@ -1,0 +1,17 @@
+➖ One minus sign decides this.
+
+CAT 2017 (Slot 1): Find log₀.₀₀₈ √5 + log√3 81 − 7.
+
+Write every number as a power of the same base: √3 = 3^½, 81 = 3⁴, 0.008 = 5⁻³, √5 = 5^½.
+Then the log is just (power of the number) ÷ (power of the base).
+When the base and the number sit on opposite sides of 1, the log is negative.
+
+Drop that minus sign… and you land on option D instead of C.
+
+How many seconds did it take you? Drop your time in the comments 👇
+
+Practise CAT logarithm PYQs for free on catclub.in, and let AI Mentor show you where your marks slip.
+
+📌 Save this for revision, and follow @catclub_in for more PYQ breakdowns.
+
+#CAT2027 #CATPrep #CATQuant #Logarithms #QuantTricks #CATPYQ #MBAPrep #XAT #SNAP #NMAT
